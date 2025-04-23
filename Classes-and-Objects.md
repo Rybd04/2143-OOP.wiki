@@ -12,11 +12,8 @@ An object is an instance of a class. It represents an implementation of a class 
 
 A class is like a blueprint for a house with objects being the actual houses. Each house will have the same structure but they can have different attributes.
 
-## Basic example
-
-`#include <iostream>
-using namespace std;
-
+## Basic Code Example
+```
 // Define a class
 class Car {
 public:
@@ -43,7 +40,7 @@ int main() {
 
     return 0;
 }
-`
+```
 
 ## Image
 ![image](https://github.com/user-attachments/assets/4ce93fb4-91ad-4df7-b4fc-fe522cdcf888)
