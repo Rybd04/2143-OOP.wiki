@@ -1,7 +1,7 @@
 ## Definition
 
 ### Static Methods and Variables
-static methods and static variables belong to the class itself rather than any instance of the class.
+Static methods and static variables belong to the class itself rather than any instance of the class.
 
 ## Explanation
 This variable is shared among all instances of a class. It is like how all cars have four wheels.
