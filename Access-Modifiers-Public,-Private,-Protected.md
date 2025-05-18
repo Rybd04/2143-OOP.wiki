@@ -13,10 +13,16 @@ Members declared as private are only accessible inside the class. They cannot be
 Members declared as protected are accessible within the class and its derived classes (subclasses), but not from outside the class hierarchy.
 
 ## Explanation
+
+### Public
 Public is like a toy you can share with all your friends. Anyone can play with it.
 
+
+### Private
 Private is like a secret toy you keep in a box. Only you can play with it, but you can give your friends a special way to play with it if you want.
 
+
+### Protected
 Protected is like a toy you share with your family, but not with everyone. Your family can play with it, but not your friends.
 
 ## Basic Code Example
