@@ -17,9 +17,13 @@ Members declared as private are only accessible inside the class. They cannot be
 Protected
 Members declared as protected are accessible within the class and its derived classes (subclasses), but not from outside the class hierarchy.
 
+[Class Diagrams](https://github.com/Rybd04/2143-OOP/wiki/Class-Diagrams):
+
+A map of classes and their relationships.
+
 [Class Variables](https://github.com/Rybd04/2143-OOP/wiki/Class-Variables):
 
-a class variable is a variable that is shared across all instances of a class. It is declared within the class, but outside of any instance methods
+A class variable is a variable that is shared across all instances of a class. It is declared within the class, but outside of any instance methods
 
 [Classes and Objects](https://github.com/Rybd04/2143-OOP/wiki/Classes-and-Objects):
 
@@ -41,6 +45,14 @@ It refers to the bundling of data and the methods that operate on that data into
 [Encapsulation vs Information Hiding](https://github.com/Rybd04/2143-OOP/wiki/Encapsulation-vs-Information-Hiding):
 
 Information hiding is a specific aspect of encapsulation where you hide the internal details of a class from the outside world. It means that users of the class should not need to know about its internal workings, just how to use it.
+
+[Final Classes and Methods](https://github.com/Rybd04/2143-OOP/wiki/Final-Classes-and-Methods):
+
+Final Classes
+A class that can't have any subclasses.
+
+Final Methods
+A method that can't be overridden by any subclasses.
 
 [Friends C++ Specific](https://github.com/Rybd04/2143-OOP/wiki/Friends-C----Specific):
 
@@ -86,9 +98,25 @@ A feature that allows you to define multiple functions or operators with the sam
 
 Allows objects of different classes to be treated as objects of a common superclass, typically through method overriding or method overloading (depending on the language).
 
+[Sequence Diagrams](https://github.com/Rybd04/2143-OOP/wiki/Sequence-Diagrams):
+
+A timeline of how objects talk to each other. Shows the order of function calls.
+
+[State Diagrams](https://github.com/Rybd04/2143-OOP/wiki/State-Diagrams):
+
+A map of all possible states of a system. Shows how the system changes over time
+
 [Static Methods and Variables](https://github.com/Rybd04/2143-OOP/wiki/Static-Methods-and-Variables):
 
 Static methods and static variables belong to the class itself rather than any instance of the class.
+
+[UML Diagrams and Modeling](https://github.com/Rybd04/2143-OOP/wiki/UML-Diagrams-and-Modeling/_edit):
+
+The blueprint for building software. Uses many diagrams including [Use Case Diagrams](https://github.com/Rybd04/2143-OOP/wiki/Use-Case-Diagrams), [Class Diagrams](https://github.com/Rybd04/2143-OOP/wiki/Class-Diagrams), [Sequence Diagrams](https://github.com/Rybd04/2143-OOP/wiki/Sequence-Diagrams), and [State Diagrams](https://github.com/Rybd04/2143-OOP/wiki/State-Diagrams).
+
+[Use Case Diagrams](https://github.com/Rybd04/2143-OOP/wiki/Use-Case-Diagrams):
+
+A picture of what a user can do with the system.
 
 [Virtual Functions V‐Table and Dynamic Dispatch](https://github.com/Rybd04/2143-OOP/wiki/Virtual-Functions-V%E2%80%90Table-and-Dynamic-Dispatch):
 
